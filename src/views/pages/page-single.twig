@@ -1,0 +1,12 @@
+{% extends "layouts/master.twig" %}
+
+{% block content %}
+<section class="products-section">
+    <div class="container" style="max-width: 860px;">
+        <h1 class="section-title" style="margin-bottom: 1.5rem;">{{ page.title }}</h1>
+        <div class="testimonial-card" style="line-height: 1.9;">
+            {{ page.content|raw }}
+        </div>
+    </div>
+</section>
+{% endblock %}

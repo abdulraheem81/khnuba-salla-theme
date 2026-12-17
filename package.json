@@ -1,0 +1,9 @@
+{
+  "name": "nukhba-salla-theme",
+  "version": "1.0.0",
+  "description": "نخبة سلة - ثيم احترافي متكامل لمتاجر سلة",
+  "scripts": {
+    "check": "node scripts/check-theme.mjs",
+    "zip": "zip -r nukhba-salla-theme.zip twilight.json src -x '*.DS_Store'"
+  }
+}
