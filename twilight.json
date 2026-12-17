@@ -10,6 +10,7 @@
     "en": "A professional Salla theme featuring modern luxury design, smooth animations, interactive announcement bar, and premium product cards."
   },
   "support_url": "https://salla.dev",
+  "repository": "https://github.com/abdulraheem81/khnuba-salla-theme",
   "features": [
     "component-product-card"
   ],
