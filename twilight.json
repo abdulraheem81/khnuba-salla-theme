@@ -1,0 +1,85 @@
+{
+  "name": {
+    "ar": "نخبة سلة - ثيم احترافي",
+    "en": "Nukhba Salla - Pro Theme"
+  },
+  "version": "1.0.0",
+  "author": "Antigravity Studio",
+  "description": {
+    "ar": "ثيم احترافي متكامل لمتاجر سلة يتميز بتصميم عصري، تأثيرات حركية ناعمة، شريط إعلانات تفاعلي، وبطاقات منتجات فاخرة.",
+    "en": "A professional Salla theme featuring modern luxury design, smooth animations, interactive announcement bar, and premium product cards."
+  },
+  "support_url": "https://salla.dev",
+  "features": [
+    "component-product-card",
+    "component-header",
+    "component-footer",
+    "dark-mode-ready",
+    "rtl-optimized"
+  ],
+  "settings": [
+    {
+      "id": "primary_color",
+      "type": "color",
+      "label": {
+        "ar": "اللون الأساسي للمتجر",
+        "en": "Primary Brand Color"
+      },
+      "value": "#1E293B"
+    },
+    {
+      "id": "accent_color",
+      "type": "color",
+      "label": {
+        "ar": "اللون الثانوي (الذهبي/التمييز)",
+        "en": "Accent Color"
+      },
+      "value": "#C8A96A"
+    },
+    {
+      "id": "announcement_text",
+      "type": "string",
+      "label": {
+        "ar": "نص شريط الإعلانات العلوي",
+        "en": "Top Announcement Bar Text"
+      },
+      "value": "شحن مجاني للطلبات فوق 299 ريال | استخدم كود: PRO15 لخصم 15%"
+    },
+    {
+      "id": "announcement_active",
+      "type": "boolean",
+      "label": {
+        "ar": "تفعيل شريط الإعلانات",
+        "en": "Enable Announcement Bar"
+      },
+      "value": true
+    },
+    {
+      "id": "hero_title",
+      "type": "string",
+      "label": {
+        "ar": "عنوان الواجهة الرئيسية",
+        "en": "Hero Title"
+      },
+      "value": "أناقة التفاصيل.. تصنع الفرق"
+    },
+    {
+      "id": "hero_subtitle",
+      "type": "string",
+      "label": {
+        "ar": "الوصف المختصر للواجهة",
+        "en": "Hero Subtitle"
+      },
+      "value": "اكتشف مجموعتنا المختارة بعناية لتمنحك تجربة تسوق استثنائية وجودة لا تضاهى."
+    },
+    {
+      "id": "flash_sale_end",
+      "type": "string",
+      "label": {
+        "ar": "تاريخ انتهاء العرض (YYYY-MM-DDTHH:MM:SS)",
+        "en": "Flash Sale End Date"
+      },
+      "value": "2026-12-31T23:59:59"
+    }
+  ]
+}

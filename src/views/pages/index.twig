@@ -1,0 +1,195 @@
+{% extends "layouts/master.twig" %}
+
+{% block content %}
+    {# 1. Hero Section with Gradient & Floating Elements #}
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content" data-animate="fade-up">
+                <span class="hero-eyebrow">تشكيلة 2026 الحصرية</span>
+                <h1 class="hero-title">{{ theme.settings.get('hero_title', 'أناقة التفاصيل.. تصنع الفرق') }}</h1>
+                <p class="hero-subtitle">{{ theme.settings.get('hero_subtitle', 'اكتشف مجموعتنا المختارة بعناية لتمنحك تجربة تسوق استثنائية وجودة لا تضاهى.') }}</p>
+                <div class="hero-cta">
+                    <a href="#featured-products" class="btn-primary-lux">تسوق الآن</a>
+                    <a href="/offers" class="btn-outline-lux">استكشف العروض</a>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-animate="fade-in">
+                <div class="hero-card-glass">
+                    <div class="flash-sale-box">
+                        <span class="flash-label">ينتهي العرض خلال</span>
+                        <div class="countdown-timer" id="flash-countdown" data-end="{{ theme.settings.get('flash_sale_end', '2026-12-31T23:59:59') }}">
+                            <div class="time-unit"><span id="cd-days">00</span><small>يوم</small></div>
+                            <div class="time-unit"><span id="cd-hours">00</span><small>ساعة</small></div>
+                            <div class="time-unit"><span id="cd-mins">00</span><small>دقيقة</small></div>
+                            <div class="time-unit"><span id="cd-secs">00</span><small>ثانية</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {# 2. Value Proposition Strip #}
+    <section class="features-strip">
+        <div class="container features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">✦</div>
+                <div>
+                    <h3>جودة مضمونة</h3>
+                    <p>منتجات أصلية 100% مفحوصة بعناية</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <div>
+                    <h3>شحن سريع ومجاني</h3>
+                    <p>توصيل لجميع المناطق خلال 24-48 ساعة</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡</div>
+                <div>
+                    <h3>دفع آمن ومتعدد</h3>
+                    <p>مدى، Apple Pay، تمارا، وتابّي</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">↺</div>
+                <div>
+                    <h3>استرجاع مرن</h3>
+                    <p>إمكانية الاستبدال خلال 14 يوماً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {# 3. Categories Section #}
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag">تصفح حسب الفئة</span>
+                    <h2 class="section-title">التصنيفات المميزة</h2>
+                </div>
+                <a href="/categories" class="view-all-link">جميع التصنيفات ←</a>
+            </div>
+
+            <div class="categories-grid">
+                <a href="/category/luxury-watches" class="category-card">
+                    <div class="category-badge">جديد</div>
+                    <h3>الساعات الفاخرة</h3>
+                    <p>تشكيلة كلاسيكية وعصرية</p>
+                </a>
+                <a href="/category/perfumes" class="category-card">
+                    <div class="category-badge">الأكثر مبيعاً</div>
+                    <h3>العطور الشرقية</h3>
+                    <p>ثبات وفوحان استثنائي</p>
+                </a>
+                <a href="/category/accessories" class="category-card">
+                    <h3>الإكسسوارات</h3>
+                    <p>تفاصيل تكمل أناقتك</p>
+                </a>
+                <a href="/category/gifts" class="category-card">
+                    <h3>باقات الهدايا</h3>
+                    <p>تغليف فاخر لكل المناسبات</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    {# 4. Featured Products Section (Salla Dynamic Component) #}
+    <section id="featured-products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag">الأكثر طلباً</span>
+                    <h2 class="section-title">منتجات مختارة لك</h2>
+                </div>
+                <a href="/products" class="view-all-link">عرض الكل ←</a>
+            </div>
+
+            {# Salla Twilight Native Products Slider/Grid #}
+            <salla-products-list source="selected" limit="8" grid-columns="4"></salla-products-list>
+        </div>
+    </section>
+
+    {# 4. Customer Testimonials #}
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">آراء عملائنا</span>
+                <h2 class="section-title">ثقتكم هي سر نجاحنا</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"تجربة تسوق رائعة جداً، التغليف فاخر والتوصيل كان أسرع مما توقعت. أنصح بالتعامل معهم بشدة."</p>
+                    <div class="author">
+                        <strong>سارة العتيبي</strong>
+                        <span>عميلة موثقة</span>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"الجودة تفوق السعر بمراحل، وخدمة العملاء متجاوبة جداً وسريعة في الرد."</p>
+                    <div class="author">
+                        <strong>خالد الدوسري</strong>
+                        <span>عميل موثق</span>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"أفضل متجر تعاملت معه في سلة من ناحية الترتيب وسهولة الطلب والوضوح."</p>
+                    <div class="author">
+                        <strong>نورة القحطاني</strong>
+                        <span>عميلة موثقة</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    {# 6. FAQ Accordion Section #}
+    <section class="faq-section">
+        <div class="container faq-container">
+            <div class="section-header center">
+                <span class="section-tag">لديك استفسار؟</span>
+                <h2 class="section-title">الأسئلة الشائعة</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>كم تستغرق مدة الشحن والتوصيل؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>يتم تجهيز الطلبات خلال 24 ساعة، ويستغرق التوصيل داخل المدن الرئيسية من 1 إلى 3 أيام عمل، ولباقي المناطق من 3 إلى 5 أيام عمل.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>هل جميع المنتجات أصلية ومضمونة؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>نعم، نضمن لك أن جميع منتجاتنا أصلية 100% وتخضع لفحص الجودة قبل الشحن مع ضمان استبدال واسترجاع مرن.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>ما هي طرق الدفع المتاحة في المتجر؟</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>نوفر الدفع عبر مدى، البطاقات الائتمانية (Visa / Mastercard)، Apple Pay، بالإضافة إلى خيارات التقسيط عبر تمارا وتابّي.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
