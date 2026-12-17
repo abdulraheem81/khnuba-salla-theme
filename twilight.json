@@ -14,6 +14,7 @@
   "features": [
     "component-product-card"
   ],
+  "components": [],
   "settings": [
     {
       "id": "primary_color",
